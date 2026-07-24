@@ -41,3 +41,13 @@ Today I learned:
 - modelVersion is NOT the Maven installation version.
 - It defines the version of the POM model.
 - Maven uses it to parse the project structure correctly.
+## Mission 04
+
+### groupId
+
+Today I learned:
+
+- groupId identifies the organization.
+- It is part of Maven artifact identity.
+- It usually follows the reverse domain naming convention.
+- Our project uses: io.github.nur13171
