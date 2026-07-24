@@ -31,3 +31,13 @@ Today I learned:
 - Namespace identifies the specification.
 - Schema defines the rules.
 - IntelliJ validates Maven POM using the schema.
+
+## Mission 03
+
+### modelVersion
+
+Today I learned:
+
+- modelVersion is NOT the Maven installation version.
+- It defines the version of the POM model.
+- Maven uses it to parse the project structure correctly.
