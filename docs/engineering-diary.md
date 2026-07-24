@@ -81,3 +81,14 @@ Today I learned:
 - Libraries usually use `jar`.
 - Web applications commonly use `war`.
 - Packaging influences Maven's build lifecycle.
+
+
+## Mission 09
+
+### build
+
+Today I learned:
+
+- build is the entry point of Maven build configuration.
+- Plugins live inside the build section.
+- Even without plugins, Maven can build using default lifecycle bindings.
