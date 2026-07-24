@@ -19,3 +19,15 @@ Today I learned that XML itself does not know what a <project> tag means.
 The meaning comes from the XML namespace.
 
 This was the first step toward understanding Maven POM internals.
+
+
+## Mission 02
+
+### XML Namespace & Schema
+
+Today I learned:
+
+- XML does not know business rules.
+- Namespace identifies the specification.
+- Schema defines the rules.
+- IntelliJ validates Maven POM using the schema.
