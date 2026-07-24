@@ -60,3 +60,13 @@ Today I learned:
 - artifactId identifies a specific Maven module.
 - Repository name and artifactId do not have to be the same.
 - Our parent module uses the artifactId: platform-parent.
+## Mission 06
+
+### version
+
+Today I learned:
+
+- version is part of an artifact's identity.
+- SNAPSHOT means the project is under development.
+- Release versions are immutable.
+- Semantic Versioning uses MAJOR.MINOR.PATCH.
