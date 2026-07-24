@@ -92,3 +92,14 @@ Today I learned:
 - build is the entry point of Maven build configuration.
 - Plugins live inside the build section.
 - Even without plugins, Maven can build using default lifecycle bindings.
+
+## Mission 10
+
+### plugins
+
+Today I learned:
+
+- Plugins are the engines of Maven.
+- Every build task is performed by a plugin.
+- The build section contains plugin configuration.
+- Maven can use default plugins even if none are explicitly declared.
