@@ -70,3 +70,14 @@ Today I learned:
 - SNAPSHOT means the project is under development.
 - Release versions are immutable.
 - Semantic Versioning uses MAJOR.MINOR.PATCH.
+## Mission 07
+
+### packaging
+
+Today I learned:
+
+- Packaging defines the output artifact type.
+- Parent projects use `pom` packaging.
+- Libraries usually use `jar`.
+- Web applications commonly use `war`.
+- Packaging influences Maven's build lifecycle.
