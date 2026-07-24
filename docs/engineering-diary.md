@@ -51,3 +51,12 @@ Today I learned:
 - It is part of Maven artifact identity.
 - It usually follows the reverse domain naming convention.
 - Our project uses: io.github.nur13171
+## Mission 05
+
+### artifactId
+
+Today I learned:
+
+- artifactId identifies a specific Maven module.
+- Repository name and artifactId do not have to be the same.
+- Our parent module uses the artifactId: platform-parent.
